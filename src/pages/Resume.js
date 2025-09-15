@@ -17,13 +17,12 @@ export default function Resume() {
       degree: "Bachelor in Computer Application",
       school: "Pillai college of arts and science",
       year: "2024 - present",
-      gpa: "7.26/10",
+      gpa: "7.36/10",
     },
     {
       degree: "HSC",
       school: "Seth Hirachand Mutha College of Arts, Commerce and Science",
       year: "2022 - 2024",
-      gpa: "36.66%",
     }
   ];
 
