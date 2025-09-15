@@ -1,70 +1,90 @@
-# Getting Started with Create React App
+# Personal Portfolio Website – Neev
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+**Live Website: https://neeev999.github.io/
 
-## Available Scripts
 
-In the project directory, you can run:
+## Project Overview
 
-### `npm start`
+This project is a Personal Portfolio Website built using React.js. It highlights my academic and technical background, showcases projects, and provides ways to connect with me.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Features
 
-### `npm test`
+* **Home** / About Section – Introduction, background, and career goals.
+* **Resume Section** – Education details, technical skills, and achievements.
+* **Portfolio Section** – Displays projects with filtering capabilities.
+* **Contact Section** – A form and details to reach out easily.
+* **Responsive Design** – Works seamlessly across desktops, tablets, and mobile devices.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## Tech Stack
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+* **React.js (v19.1.1)** – Frontend framework for building UI components.
+* **Material-UI (MUI v7.3.2)** – For responsive layout and styled components.
+* **Emotion** – For CSS-in-JS styling integration.
+* **React Router DOM (v7.8.2)** – For navigation and routing between sections.
+* **JavaScript (ES6+)** – Core programming language.
+* **HTML5 & CSS3** – Structure and styling.
+* **gh-pages (v6.3.0)** – For deploying the project on GitHub Pages.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## React Features Used
 
-### `npm run eject`
+* **Components** – Modular sections (Home, Resume, Portfolio, Contact).
+* **Props & State** – Data handling and dynamic UI updates.
+* **React Router DOM** – Smooth transitions and navigation.
+* **Event Handling** – User interactions like form submission and project filtering.
+* **Conditional Rendering** – Portfolio filters display different projects dynamically.
+* **CSS-in-JS (Emotion)** – Styled components with scoped, maintainable CSS.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+---
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## APIs / Additional Ideas
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+* **Form Handling** – Contact form can be extended with EmailJS or backend API.
+* **Dynamic Filtering** – Projects in portfolio categorized by type and domain.
+* **Future Enhancements** – Adding animations (Framer Motion), backend integration for form data.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## Screenshots
 
-## Learn More
+### Home / About Section
+<img width="1595" height="1012" alt="home" src="https://github.com/user-attachments/assets/e8cb792a-834e-4a20-8aa4-ba6756d7876f" />
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+### Resume Section
+<img width="1482" height="844" alt="resume" src="https://github.com/user-attachments/assets/93c18e72-4e44-4437-ad48-9dbbd76fe352" />
 
-To learn React, check out the [React documentation](https://reactjs.org/).
 
-### Code Splitting
+### Portfolio Section
+<img width="1501" height="980" alt="portfolio" src="https://github.com/user-attachments/assets/8b90fd8f-3f3a-42ae-a1c1-797f1782c6c0" />
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+### Contact Section
+<img width="1314" height="996" alt="contact" src="https://github.com/user-attachments/assets/2fbf49a6-0ff1-44fd-a6ac-cb6c547a0255" />
 
-### Analyzing the Bundle Size
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+## Project Structure
 
-### Making a Progressive Web App
+```
+portfolio-neev/
+│── public/               # Static assets
+│── src/
+│   ├── components/       # React components (Home, Resume, Portfolio, Contact)
+│   ├── App.js            # Root component
+│   ├── index.js          # Entry point
+│── package.json          # Dependencies & project config
+│── README.md             # Project documentation
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+---
 
-### Advanced Configuration
+## Design Decisions
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+* Chose **React.js** for reusable components and scalability.
+* Used **Material-UI + Emotion** for modern styling and responsiveness.
+* Clear separation of sections into components for maintainability.
+* Minimalist design to keep focus on content.
+* Deployment via GitHub Pages for easy accessibility.
 
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+---
