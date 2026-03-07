@@ -1,8 +1,5 @@
 # Personal Portfolio Website – Neev
 
-**Live Website: https://neeev999.github.io/
-
-
 ## Project Overview
 
 This project is a Personal Portfolio Website built using React.js. It highlights my academic and technical background, showcases projects, and provides ways to connect with me.
